@@ -1,45 +1,48 @@
-# 🛸 BUBBLES GB — Cybernetic Matrix & Tactical Interest Leaderboard
+# 🛸 BUBBLES GB - Personal Interest Matrix
 
-**Bubbles GB** is a futuristic, interactive web dashboard designed to track, rank, and analyze your personal interests, hobbies, and tactical focus areas. Built with a cyberpunk HUD interface, real-time analytics, mission history logging, and drag-and-drop reordering, it serves as a dynamic command center for your personal goals and lifestyle matrix.
+**Bubbles GB** is an interactive web dashboard designed to track, rank, and organize your personal interests, hobbies, and focus areas. Built with a clean dark-mode 2027 UI, responsive multi-screen layouts (including a right-side action panel and a bottom-left **INFO** modal), mission snapshot logging, and drag-and-drop reordering, it works as a flexible personal interest board.
 
 ---
 
 ## ✨ Features & Capabilities
 
-- **Cybernetic HUD Interface:** Sleek dark-mode aesthetic with holographic neon accents, glowing status indicators, and responsive grid/list layouts.
-- **Operator Override Mode:** Secure admin mode (authenticated via passcode `boogieis15`) allowing drag-and-drop node re-ranking, node additions, and inline editing.
-- **Dynamic Rank Tracking:** Real-time visual rank indicators, climb/drop deltas, and visual score indicators (1–100 scale).
-- **Mission History Vault:** Save dated snapshot records ("Mission Logs") of your top priorities to track how your focus evolves over time.
-- **Telemetry Analytics:** Instant breakdown of your node matrix by category distribution and top-scoring interests.
-- **Portable JSON Sync:** Export and import your complete database snapshot for seamless device migration and backup.
-- **Cloud & Local Persistence:** Syncs with Firebase Firestore when online, with an automatic fallback to browser LocalStorage.
+* **Responsive 2027 Dark UI:** Adaptable across desktop, tablet, and mobile screen sizes with the **Bubbles GB** mark in the top left, a right-side action panel (responsive dock on smaller screens), and a bottom-left **INFO** button.
+* **Operator Override Mode:** Secure edit mode (authenticated via passcode `boogieis15`) allowing drag-and-drop node re-ranking, arrow shifting, node additions, and inline editing to make the page your own.
+* **Dynamic Rank Tracking:** Real-time rank badges, climb/drop deltas compared to your latest snapshot, and enjoyability index bars (1–100 scale).
+* **Mission History Vault:** Save dated snapshot records ("Mission Logs") of your rankings and notes to track how your priorities shift over time.
+* **Page Info & Cache Notice:** Quick **INFO** modal in the bottom-left corner explaining the `boogieis15` passcode and reminding you to export backups since data runs in your browser cache and can be erased automatically by your device.
+* **Portable JSON Sync:** Export and import your complete nodes and mission snapshot history as `.json` files for backup or transfer.
+* **Cloud & Local Persistence:** Syncs with Firebase Firestore when configured/online, with automatic fallback to browser `localStorage`.
 
 ---
 
 ## 🔒 Security & Operator Access
 
 To modify rank order, add new nodes, or edit existing items:
-1. Click the **OPERATOR** button in the top HUD.
+
+1. Click **OPERATOR** in the action panel.
 2. Enter the security passcode:
-   ```text
-   boogieis15
-   ```
-3. Once engaged, drag cards using the handle, or use the quick arrow keys to shift rankings.
+```text
+boogieis15
+
+```
+
+
+3. Once unlocked, drag cards to reorder, use the arrow buttons to shift rankings, or add/edit nodes.
 
 ---
 
 ## 🚀 Quick Start
 
 1. Open `index.html` in any modern web browser.
-2. Filter or search interests using the top matrix controls.
-3. Switch between **Grid View** and **List View** to adjust visual density.
-4. Access **ANALYTICS** or **VAULT** to inspect node breakdowns and previous mission logs.
+2. Search or filter interests by category, switch between **Grid View** and **List View**, or change the sort order.
+3. Use **SAVE LOG** and **VAULT** to record and review snapshots, **DATA** to export/import `.json` backups, and **INFO** in the bottom-left corner for passcode and browser-cache backup details.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **HTML5 & Tailwind CSS** (Cyberpunk theme extension)
-- **JavaScript (ES6+)**
-- **Lucide Icons**
-- **Firebase Firestore / Auth** (Optional cloud sync with local fallback)
+* **HTML5 & Tailwind CSS**
+* **JavaScript (ES6+)**
+* **Lucide Icons**
+* **Firebase Firestore / Auth** (Optional cloud sync with `localStorage` fallback)
